@@ -1,0 +1,23 @@
+{
+  "name": "telegram-auto-forward-bot",
+  "version": "1.0.0",
+  "description": "Bot Telegram untuk auto forward pesan ke grup-grup terdaftar",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "auto-forward"
+  ],
+  "author": "dazell",
+  "license": "MIT",
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.2"
+  }
+}
